@@ -6,7 +6,7 @@
 
 ------------------------------------------------------------------------
 
-## ⚙️ Project Type Flags
+## ⚙️ Project Type
 
 -   [ ] Exploratory Data Analysis (EDA)
 -   [ ] SQL Analysis / Querying
